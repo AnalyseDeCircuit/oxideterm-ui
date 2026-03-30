@@ -41,7 +41,7 @@ oxideterm-ui/
 ├── tailwind.config.js               # Tailwind CSS 4 config
 ├── README.md                        # User documentation
 ├── STRUCTURE.md                     # This file
-├── LICENSE.md                       # PolyForm Noncommercial 1.0.0
+├── LICENSE.md                       # Apache License 2.0
 └── .gitignore                       # Git ignore rules
 ```
 
@@ -507,13 +507,13 @@ const Dialog = lazy(() => import('oxideterm-ui').then(m => ({ default: m.Dialog 
 
 ## 📄 License
 
-**PolyForm Noncommercial 1.0.0**
+**Apache License 2.0**
 
 - ✅ Personal use
 - ✅ Educational use
 - ✅ Non-commercial projects
-- ✅ Open source projects (non-commercial)
-- ❌ Commercial use (requires separate license)
+- ✅ Open source projects
+- ✅ Commercial use
 
 ## 🔗 Related Projects
 

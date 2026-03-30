@@ -104,7 +104,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Package Info
 - **Name**: oxideterm-ui
 - **Version**: 0.1.0
-- **License**: PolyForm Noncommercial 1.0.0
+- **License**: Apache-2.0
 - **Repository**: Extracted from OxideTerm
 - **Bundle Size**: ~50KB (minified, excluding peer deps)
 

@@ -6,7 +6,6 @@ export { Button, buttonVariants } from './components/ui/button';
 export { Checkbox } from './components/ui/checkbox';
 export {
   Command,
-  CommandDialog,
   CommandInput,
   CommandList,
   CommandEmpty,
@@ -95,7 +94,10 @@ export {
   TooltipContent,
   TooltipProvider,
 } from './components/ui/tooltip';
-export { FontSizeHUD } from './components/ui/FontSizeHUD';
+export { useFontSizeHUD } from './components/ui/FontSizeHUD';
+
+// Hooks
+export { toast, useToastStore } from './hooks/useToast';
 
 // Utilities
 export { cn } from './lib/utils';

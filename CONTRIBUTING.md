@@ -110,7 +110,7 @@ OxideTerm UI follows these principles:
 
 ## 📄 License
 
-By contributing, you agree that your contributions will be licensed under the PolyForm Noncommercial 1.0.0 license.
+By contributing, you agree that your contributions will be licensed under the Apache License 2.0.
 
 ## 🤝 Code of Conduct
 

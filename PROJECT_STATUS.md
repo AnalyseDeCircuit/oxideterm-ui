@@ -47,7 +47,7 @@
 - [x] EXAMPLES.md (17KB) - Usage examples for all components
 - [x] CHANGELOG.md (136 lines) - Version history
 - [x] CONTRIBUTING.md (130 lines) - Contribution guidelines
-- [x] LICENSE.md (130 lines) - PolyForm Noncommercial 1.0.0
+- [x] LICENSE.md - Apache License 2.0
 
 ### Quality Assurance ✅
 - [x] All components use Radix UI primitives
@@ -64,7 +64,7 @@
   "name": "oxideterm-ui",
   "version": "0.1.0",
   "description": "Modern UI component library extracted from OxideTerm",
-  "license": "PolyForm Noncommercial 1.0.0"
+  "license": "Apache-2.0"
 }
 ```
 

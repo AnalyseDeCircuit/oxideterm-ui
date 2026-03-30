@@ -490,9 +490,9 @@ All components are:
 
 ## 📄 License
 
-**PolyForm Noncommercial 1.0.0**
+**Apache License 2.0**
 
-Free for personal, educational, and non-commercial use. Commercial use requires a separate license.
+Licensed under the Apache License, Version 2.0. You may use, distribute, and modify this software under the terms of the Apache 2.0 license.
 
 See [LICENSE.md](LICENSE.md) for full details.
 

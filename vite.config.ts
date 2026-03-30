@@ -31,6 +31,7 @@ export default defineConfig({
         'cmdk',
         'lucide-react',
         'tailwind-merge',
+        'zustand',
       ],
       output: {
         globals: {
